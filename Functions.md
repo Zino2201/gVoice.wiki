@@ -1,3 +1,12 @@
+# Table of Contents
+- [Speech Recognition API](#speech-recognition-api)
+  - [gvoice.InitRecognition](#gvoiceinitrecognitionculture-choices)
+  - [gvoice.StartRecognition](#gvoicestartrecognition)
+  - [gvoice.StopRecognition](#gvoicestoprecognition)
+  - [gvoice.FlushRecognitionQueue](#gvoiceflushrecognitionqueue-internal)
+- [Text to Speech API](#text-to-speech-api)
+   - [gvoice.Speak](#gvoicespeaktext)
+
 # Speech Recognition API
 ## gvoice.InitRecognition(culture, choices)
 Initialize the speech recognition engine. *Can be called multiple times (this will stop all recognitions).*
@@ -12,7 +21,7 @@ Initialize the speech recognition engine. *Can be called multiple times (this wi
 ### Example
 `gvoice.InitRecognition("fr-FR", { "Bonjour", "ça va ?" })`
 
-## gvoice.StopRecognition()
+## gvoice.StartRecognition()
 Start recognition
 
 `gvoice.StartRecognition()`
